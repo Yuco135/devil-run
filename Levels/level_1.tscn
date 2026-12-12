@@ -1,8 +1,10 @@
 [gd_scene format=4 uid="uid://craftaxkfqowu"]
 
 [ext_resource type="PackedScene" uid="uid://thbiwcyjtgbr" path="res://player.tscn" id="1_dilhk"]
+[ext_resource type="Script" uid="uid://dcb7wnh4pdhtr" path="res://Levels/level_1.gd" id="1_syshm"]
 [ext_resource type="Texture2D" uid="uid://belovw2mggj1r" path="res://Art/GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="2_3mhv4"]
 [ext_resource type="PackedScene" uid="uid://cxhxnyv0spcx5" path="res://devil.tscn" id="3_3mhv4"]
+[ext_resource type="PackedScene" uid="uid://cesud1lgjx7ii" path="res://Weapons/dash.tscn" id="4_rf6l5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rf6l5"]
 texture = ExtResource("2_3mhv4")
@@ -277,12 +279,16 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_rf6l5")
 
 [node name="Level 1" type="Node2D" unique_id=1488346781]
+script = ExtResource("1_syshm")
 
 [node name="Player" parent="." unique_id=281320051 instance=ExtResource("1_dilhk")]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2087800000]
-tile_map_data = PackedByteArray("AAD6/wYAAAAAAAAAAAD7/wYAAAABAAAAAAD8/wYAAAACAAAAAAD9/wYAAAADAAAAAAD+/wYAAAAEAAAAAAD//wYAAAAFAAAAAAAAAAYAAAAGAAAAAAABAAYAAAAHAAAAAAACAAYAAAAIAAAAAAADAAYAAAAJAAAAAAAEAAYAAAAKAAAAAAAFAAYAAAALAAAAAAA=")
+tile_map_data = PackedByteArray("AAD6/wYAAAAAAAAAAAD7/wYAAAABAAAAAAD8/wYAAAACAAAAAAD9/wYAAAADAAAAAAD+/wYAAAAEAAAAAAD//wYAAAAFAAAAAAAAAAYAAAAGAAAAAAABAAYAAAAHAAAAAAACAAYAAAAIAAAAAAADAAYAAAAJAAAAAAAEAAYAAAAKAAAAAAAFAAYAAAALAAAAAAAGAAYAAAAAAAAAAAAHAAYAAAABAAAAAAAIAAYAAAACAAAAAAAJAAYAAAADAAAAAAAKAAYAAAAEAAAAAAALAAYAAAAFAAAAAAAMAAYAAAAGAAAAAAANAAYAAAAHAAAAAAAOAAYAAAAIAAAAAAAPAAYAAAAJAAAAAAAQAAYAAAAKAAAAAAARAAYAAAALAAAAAAASAAYAAAAAAAAAAAATAAYAAAABAAAAAAAUAAYAAAACAAAAAAAVAAYAAAADAAAAAAAWAAYAAAAEAAAAAAAXAAYAAAAFAAAAAAAYAAYAAAAGAAAAAAAZAAYAAAAHAAAAAAAaAAYAAAAIAAAAAAAbAAYAAAAJAAAAAAAcAAYAAAAKAAAAAAAdAAYAAAALAAAAAAAeAAYAAAAAAAAAAAAfAAYAAAABAAAAAAAgAAYAAAACAAAAAAAhAAYAAAADAAAAAAAiAAYAAAAEAAAAAAAjAAYAAAAFAAAAAAAkAAYAAAAGAAAAAAAlAAYAAAAHAAAAAAAmAAYAAAAIAAAAAAAnAAYAAAAJAAAAAAAoAAYAAAAKAAAAAAApAAYAAAALAAAAAAA=")
 tile_set = SubResource("TileSet_3sy6q")
 
-[node name="Area2D" parent="." unique_id=361740186 instance=ExtResource("3_3mhv4")]
-position = Vector2(-238, -276)
+[node name="Devil" parent="." unique_id=361740186 instance=ExtResource("3_3mhv4")]
+position = Vector2(-304, -440)
+
+[node name="Dash" parent="." unique_id=1375324094 instance=ExtResource("4_rf6l5")]
+position = Vector2(61, -316)

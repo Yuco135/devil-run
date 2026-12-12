@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://cesud1lgjx7ii"]
-
-[ext_resource type="Texture2D" uid="uid://bp4n5kfq4iuee" path="res://Art/Placeholder art/sunshot.webp" id="1_o1sqx"]
-
-[node name="Node2D" type="Node2D" unique_id=381217115]
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1751538827]
-position = Vector2(600, 336)
-texture = ExtResource("1_o1sqx")

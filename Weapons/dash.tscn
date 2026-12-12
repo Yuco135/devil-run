@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cesud1lgjx7ii"]
+
+[ext_resource type="Script" uid="uid://dn6qyf3ogv8tr" path="res://Weapons/dash.gd" id="1_4sdbd"]
+[ext_resource type="Texture2D" uid="uid://bp4n5kfq4iuee" path="res://Art/Placeholder art/sunshot.webp" id="2_bjk32"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
+size = Vector2(1201.7778, 680.6996)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=142583395]
+script = ExtResource("1_4sdbd")
+
+[node name="Dash" type="Area2D" parent="." unique_id=1375324094]
+
+[node name="Sprite2D" type="Sprite2D" parent="Dash" unique_id=1096387376]
+position = Vector2(255, 228.00002)
+scale = Vector2(0.28125, 0.30703703)
+texture = ExtResource("2_bjk32")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dash" unique_id=1640088379]
+position = Vector2(254.99998, 228.5)
+scale = Vector2(0.28125, 0.30703703)
+shape = SubResource("RectangleShape2D_3sy6q")
+
+[node name="dash_timer" type="Timer" parent="." unique_id=1886552305]
+
+[connection signal="body_entered" from="Dash" to="Dash" method="_on_body_entered"]
+[connection signal="timeout" from="dash_timer" to="Dash" method="_on_dash_timer_timeout"]
