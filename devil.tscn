@@ -1,17 +1,22 @@
 [gd_scene format=3 uid="uid://cxhxnyv0spcx5"]
 
 [ext_resource type="Texture2D" uid="uid://tdn566vn3blp" path="res://Art/wall of hands.png" id="1_4x51x"]
+[ext_resource type="Script" uid="uid://bfwu353mngpc0" path="res://devil.gd" id="1_nugmr"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
-size = Vector2(16.29091, 64)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bp5kt"]
+size = Vector2(97.999985, 318.00003)
 
-[node name="Node2D" type="Node2D" unique_id=1267852237]
+[node name="Area2D" type="Area2D" unique_id=361740186]
+script = ExtResource("1_nugmr")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=76828659]
-position = Vector2(4.5, 0)
-scale = Vector2(0.85937506, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2004462260]
+position = Vector2(0, -141.99998)
+scale = Vector2(5, 9.4375)
 texture = ExtResource("1_4x51x")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=1696555212]
-position = Vector2(-23.854546, 0)
-shape = SubResource("RectangleShape2D_3sy6q")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=530659280]
+position = Vector2(-117.999985, -140.11247)
+scale = Vector2(0.9999999, 1.8874997)
+shape = SubResource("RectangleShape2D_bp5kt")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -13,7 +13,7 @@ config_version=5
 config/name="Devil Run"
 run/main_scene="uid://craftaxkfqowu"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://Art/Placeholder art/icon.svg"
 
 [display]
 
