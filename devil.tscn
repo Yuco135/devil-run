@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cxhxnyv0spcx5"]
+
+[ext_resource type="Texture2D" uid="uid://tdn566vn3blp" path="res://Art/wall of hands.png" id="1_4x51x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
+size = Vector2(16.29091, 64)
+
+[node name="Node2D" type="Node2D" unique_id=1267852237]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=76828659]
+position = Vector2(4.5, 0)
+scale = Vector2(0.85937506, 1)
+texture = ExtResource("1_4x51x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=1696555212]
+position = Vector2(-23.854546, 0)
+shape = SubResource("RectangleShape2D_3sy6q")
