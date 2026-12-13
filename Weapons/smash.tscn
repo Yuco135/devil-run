@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://by7f51yfqsqym"]
 
+[ext_resource type="Script" uid="uid://dknasmxn140xg" path="res://Weapons/smash.gd" id="1_phicm"]
 [ext_resource type="Texture2D" uid="uid://c14mfvkgl1wjo" path="res://Art/Placeholder art/Stomp Neon White.png" id="1_svuh7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
 size = Vector2(502.5, 502.25)
 
 [node name="Smash" type="Area2D" unique_id=736925616]
+script = ExtResource("1_phicm")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=678359800]
 position = Vector2(736, 366)
@@ -14,3 +16,5 @@ texture = ExtResource("1_svuh7")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1510002988]
 position = Vector2(735.75, 365.875)
 shape = SubResource("RectangleShape2D_3sy6q")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
