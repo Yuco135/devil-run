@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cxhxnyv0spcx5" path="res://devil.tscn" id="3_3mhv4"]
 [ext_resource type="PackedScene" uid="uid://cesud1lgjx7ii" path="res://Weapons/dash.tscn" id="4_rf6l5"]
 [ext_resource type="PackedScene" uid="uid://by7f51yfqsqym" path="res://Weapons/smash.tscn" id="6_rfktq"]
+[ext_resource type="PackedScene" uid="uid://cpbjchwf8r3y5" path="res://rise.tscn" id="7_0urlm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rf6l5"]
 texture = ExtResource("2_3mhv4")
@@ -292,7 +293,10 @@ tile_set = SubResource("TileSet_3sy6q")
 position = Vector2(-304, -440)
 
 [node name="Dash" parent="." unique_id=1375324094 instance=ExtResource("4_rf6l5")]
-position = Vector2(18, 215)
+position = Vector2(280, -262)
 
 [node name="Smash" parent="." unique_id=736925616 instance=ExtResource("6_rfktq")]
-position = Vector2(29, -575)
+position = Vector2(67, 211)
+
+[node name="rise" parent="." unique_id=1662603524 instance=ExtResource("7_0urlm")]
+position = Vector2(-959, 173)

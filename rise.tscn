@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cpbjchwf8r3y5"]
+
+[ext_resource type="Script" uid="uid://b0ickxmexb10i" path="res://rise.gd" id="1_cj4df"]
+[ext_resource type="Texture2D" uid="uid://bp4n5kfq4iuee" path="res://Art/Placeholder art/sunshot.webp" id="1_o1sqx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
+size = Vector2(610, 352)
+
+[node name="rise" type="Area2D" unique_id=1662603524]
+script = ExtResource("1_cj4df")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1817956029]
+position = Vector2(594, 328)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_o1sqx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=675567724]
+position = Vector2(592, 323)
+shape = SubResource("RectangleShape2D_3sy6q")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

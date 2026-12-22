@@ -1,7 +1,9 @@
 extends CharacterBody2D
 
-var SPEED = 300.0
+var SPEED = 400.0
 const JUMP_VELOCITY = -700.0
+
+var amount_abilities = 0
 
 #Dash variables
 const DASH_SPEED = 1300.0
@@ -42,9 +44,11 @@ func _physics_process(delta: float) -> void:
 		$"Dash Timer".start()
 		dashing = true
 		has_dash = false
+		amount_abilities -= 1
 		
 	if has_smash and not is_on_floor() and not using_smash:
 		if Input.is_action_just_pressed("Discard"):
+			amount_abilities -= 1
 			start_fall()
 	
 	if using_smash:
@@ -56,6 +60,7 @@ func _physics_process(delta: float) -> void:
 		end_fall()
 	
 	if Input.is_action_just_pressed("Discard") and has_rise:
+		amount_abilities -= 1
 		using_rise = true
 		has_rise = false
 		rising()
@@ -64,10 +69,12 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 #Card Functions
+
+#Smash Functions
 func pick_up_smash():
 	has_smash = true
-	if Input.is_action_just_pressed("Discard") and not is_on_floor():
-		start_fall()
+	amount_abilities += 1
+
 	
 func start_fall():
 	using_smash = true
@@ -78,12 +85,19 @@ func end_fall():
 	using_smash = false
 	velocity.y = 0.0
 	
+#Dash Functions
 func pick_up_dash():
 	has_dash = true
+	amount_abilities += 1
 
 func _on_dash_timer_timeout() -> void:
 	dashing = false
 	has_dash = false
+	
+#Rise Functions
+func pick_up_rise():
+	has_rise = true
+	amount_abilities += 1
 	
 func rising():
 	velocity.y = JUMP_VELOCITY
