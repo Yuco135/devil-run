@@ -13,6 +13,7 @@ script = ExtResource("1_onrkg")
 texture = ExtResource("1_4flbx")
 
 [node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=1102527715]
+position = Vector2(0, -101)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=543894564]
 position = Vector2(1, 0)

@@ -18,6 +18,7 @@ config/icon="res://Art/Placeholder art/icon.svg"
 [autoload]
 
 Player="*uid://b81lc5ateifqj"
+TimerGlobal="*uid://texy3ja8jlfi"
 
 [display]
 
