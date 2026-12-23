@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bqqbvol0cbbrp" path="res://Art/Placeholder art/sinon sniper sao.webp" id="2_4sdbd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
-size = Vector2(995.5555, 635.10254)
+size = Vector2(995.5555, 644.8733)
 
 [node name="Dash" type="Area2D" unique_id=1375324094]
 script = ExtResource("1_4sdbd")
@@ -15,7 +15,7 @@ scale = Vector2(0.28125, 0.30703703)
 texture = ExtResource("2_4sdbd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1640088379]
-position = Vector2(255, 225.5)
+position = Vector2(255, 226.99998)
 scale = Vector2(0.28125, 0.30703703)
 shape = SubResource("RectangleShape2D_3sy6q")
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c14mfvkgl1wjo"
-path="res://.godot/imported/Stomp Neon White.png-56b69d59c4730775f808a0c29a447649.ctex"
+uid="uid://vo6tw2efv0wu"
+path="res://.godot/imported/risecard.png-4c6c5079350426bd0537c68b61393d4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Placeholder art/Stomp Neon White.png"
-dest_files=["res://.godot/imported/Stomp Neon White.png-56b69d59c4730775f808a0c29a447649.ctex"]
+source_file="res://Art/Weapon Art/risecard.png"
+dest_files=["res://.godot/imported/risecard.png-4c6c5079350426bd0537c68b61393d4b.ctex"]
 
 [params]
 

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://8dfvxamjtjuo"]
+
+[ext_resource type="Script" uid="uid://oh4f7f1mnmuf" path="res://time_example.gd" id="1_beb7n"]
+
+[node name="TimeExample" type="Control" unique_id=568828669]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_beb7n")
+
+[node name="Time" type="Label" parent="." unique_id=621065182]
+layout_mode = 0
+offset_left = 541.0
+offset_top = 361.0
+offset_right = 581.0
+offset_bottom = 384.0
+text = "Time"

@@ -307,16 +307,16 @@ tile_map_data = PackedByteArray("AAD6/wYAAAAAAAAAAAD7/wYAAAABAAAAAAD8/wYAAAACAAA
 tile_set = SubResource("TileSet_3sy6q")
 
 [node name="Devil" parent="." unique_id=361740186 instance=ExtResource("3_3mhv4")]
-position = Vector2(-248, -113)
+position = Vector2(37, -286)
 
 [node name="Dash" parent="." unique_id=1375324094 instance=ExtResource("4_rf6l5")]
 position = Vector2(244, 383)
 
 [node name="Smash" parent="." unique_id=736925616 instance=ExtResource("6_rfktq")]
-position = Vector2(586, 299)
+position = Vector2(-421, -357)
 
 [node name="rise" parent="." unique_id=1662603524 instance=ExtResource("7_0urlm")]
-position = Vector2(-1027, 152)
+position = Vector2(-461, -103)
 
 [node name="Timer" type="Timer" parent="." unique_id=475378935]
 autostart = true

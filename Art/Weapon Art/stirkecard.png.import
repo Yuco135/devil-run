@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bp4n5kfq4iuee"
-path="res://.godot/imported/sunshot.webp-f787076e76eb0aec922790a637ab19be.ctex"
+uid="uid://bkk0722jl1wgq"
+path="res://.godot/imported/stirkecard.png-5cd0a678793adbf454bcc00e52803592.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Placeholder art/sunshot.webp"
-dest_files=["res://.godot/imported/sunshot.webp-f787076e76eb0aec922790a637ab19be.ctex"]
+source_file="res://Art/Weapon Art/stirkecard.png"
+dest_files=["res://.godot/imported/stirkecard.png-5cd0a678793adbf454bcc00e52803592.ctex"]
 
 [params]
 
